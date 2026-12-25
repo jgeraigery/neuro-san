@@ -114,7 +114,7 @@ objsize>=0.8.0
 # such block lists intact, so the original str()-repr concern is gone; the
 # ceiling stays until the 0.2.x line is verified end to end (sub-agent tool
 # results, wire shape) in a separate change.
-langchain-mcp-adapters>=0.1.7,<0.2.0
+langchain-mcp-adapters>=0.3.2,<0.4.0
 
 # Floor >=1.23.0: needed for MCP OAuth client_credentials grant, required by
 # the MCP Authentication work in cognizant-ai-lab/neuro-san#683.
