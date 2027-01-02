@@ -38,7 +38,7 @@ ARG PACKAGE_INSTALL="/usr/local/lib/python3.12/site-packages"
 
 # Stage 1: Builder Stage - Use our python base image for installations
 # Set python image as base image
-FROM python:3.12-slim as builder
+FROM python:3.15-slim as builder
 
 # Set the shell and options per hadolint recommendations
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
@@ -60,7 +60,7 @@ COPY ./requirement[s].txt ${APP_SOURCE}
 RUN pip install --prefix=/install --no-cache-dir -r ${APP_SOURCE}/requirements.txt
 
 # Stage 2: Final Stage - Use a slim Python image
-FROM python:3.12-slim AS final
+FROM python:3.15-slim AS final
 
 # Set the shell and options in each FROM section per hadolint recommendations
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
